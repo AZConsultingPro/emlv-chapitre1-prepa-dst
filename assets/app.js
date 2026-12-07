@@ -2,6 +2,7 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=(n,p=0)=>Number(n).toLocaleString('fr-FR',{maximumFractionDigits:p});
+window.EMLVNommer('c1-prepa',window.EMLV_DATA.modules);
 const DATA=window.EMLV_DATA, TERMS=window.EMLV_LEXICON.terms, SOURCES=window.EMLV_COMPANIES.companies, CONFIG=window.EMLV_CONFIG||{forms:{}};
 const navs=[['home','Accueil'],['training','Mes entraînements'],['guided','Exercice accompagné'],['lexicon','Lexique et formules'],['forms','Validations Google Forms'],['exam','Sujet blanc final']];
 const modes={worked:'Exemple accompagné',guided:'1 · Avec des indices',light:'2 · À vous de choisir',autonomous:'3 · En autonomie',extra:'Entraînement supplémentaire'};
